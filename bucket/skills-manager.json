@@ -1,12 +1,12 @@
 {
-    "version": "1.43.4",
+    "version": "1.44.0",
     "description": "Skills Manager CLI - manage AI agent skills",
     "homepage": "https://github.com/xingkongliang/skills-manager",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xingkongliang/skills-manager/releases/download/v1.43.4/skills-manager-cli-Windows-x64.exe#/skills-manager.exe",
-            "hash": "d6968c5fea46df91bcf656bb592261f4d5479d47b011a94b01dac666358ec687"
+            "url": "https://github.com/xingkongliang/skills-manager/releases/download/v1.44.0/skills-manager-cli-Windows-x64.exe#/skills-manager.exe",
+            "hash": "aba3dfb7410d82ac7498bfe45d464fef2f8fdc2d75894fdd913d29901c5e7a54"
         }
     },
     "bin": [
